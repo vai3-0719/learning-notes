@@ -418,3 +418,6 @@
 ## Learning Log - 2026-12-06
 - Reviewed new topics
 
+## Learning Log - 2026-12-08
+- Reviewed new topics
+
